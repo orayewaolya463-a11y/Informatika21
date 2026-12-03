@@ -5,28 +5,37 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: Arial, sans-serif;
     background: #f0f4ff;
     color: #26324a;
+    line-height: 1.6;
 }
 
 header {
     background: #263c83;
     color: white;
     text-align: center;
-    padding: 35px;
+    padding: 40px 20px;
 }
 
 header h1 {
-    font-size: 36px;
+    font-size: 38px;
     margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
 }
 
 nav {
     background: #182957;
     text-align: center;
-    padding: 18px;
+    padding: 20px;
 }
 
 nav a {
@@ -34,6 +43,7 @@ nav a {
     text-decoration: none;
     margin: 15px;
     font-weight: bold;
+    font-size: 17px;
 }
 
 nav a:hover {
@@ -41,42 +51,119 @@ nav a:hover {
 }
 
 section {
-    padding: 45px 20px;
+    padding: 60px 20px;
     text-align: center;
 }
 
 .hero {
     background: #dce6ff;
-    padding: 80px 20px;
+    padding: 100px 20px;
 }
 
 .hero h2 {
-    font-size: 32px;
-    margin-bottom: 15px;
-}
-
-section h2 {
+    font-size: 36px;
     color: #263c83;
     margin-bottom: 20px;
 }
 
+.hero p {
+    max-width: 750px;
+    margin: auto;
+    font-size: 19px;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 25px;
+    background: #263c83;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+.button:hover {
+    background: #182957;
+}
+
+section h2 {
+    color: #263c83;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.teacher-box {
+    background: white;
+    max-width: 650px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px #00000015;
+}
+
+.photo {
+    font-size: 75px;
+    margin-bottom: 15px;
+}
+
+.teacher-box h3 {
+    color: #263c83;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.teacher-box p {
+    margin: 12px 0;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
 .card {
     background: white;
-    padding: 25px;
-    margin: 20px auto;
-    max-width: 600px;
-    border-radius: 15px;
-    box-shadow: 0 4px 10px #00000015;
+    padding: 30px;
+    width: 300px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px #00000015;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
 }
 
 .card h3 {
     color: #263c83;
-    margin-bottom: 10px;
+    margin-bottom: 15px;
 }
 
 footer {
     background: #182957;
     color: white;
     text-align: center;
-    padding: 25px;
+    padding: 30px;
+}
+
+footer h3 {
+    color: #ffd166;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .card {
+        width: 100%;
+    }
 }
